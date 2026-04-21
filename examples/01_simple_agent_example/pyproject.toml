@@ -5,7 +5,7 @@ requires-python = ">=3.13"
 
 # put only what this example needs
 dependencies = [
-  "python-dotenv>=1.0",
+  "python-dotenv>=1.2.2",
   "vision-agents-plugins-deepgram",
   "vision-agents-plugins-elevenlabs",
   "vision-agents-plugins-anthropic",
