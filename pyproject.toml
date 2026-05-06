@@ -70,7 +70,7 @@ exclude = [
 dev = [
     "ruff",
     "mypy",
-    "pip>=25.2",
+    "pip>=26.1",
     "pytest",
     "pytest-xdist",
     "pytest-asyncio",
